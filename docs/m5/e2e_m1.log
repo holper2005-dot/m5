@@ -1,0 +1,16 @@
+PASS WebGL2 context
+PASS scene renders (not black, has contrast)  [mean=46.7 std=41.6]
+PASS keyboard W moves forward (+X), no drift  [dx=1.84 over 78 ticks]
+PASS sprint drains stamina  [stamina=0.61]
+PASS C key crouches  [crouchT=1.00]
+PASS touch look: dragging right turns right (yaw decreases ~0.42 rad)  [dyaw=0.420]
+PASS touch stick moves player while looking (simultaneous multi-touch)  [moved=3.34 m]
+PASS releasing the stick stops the player
+PASS Light button toggles flashlight (touch tap)
+PASS Crouch button toggles crouch (touch tap)
+PASS walked through doorway and stopped at east wall  [x=5.700]
+PASS flashlight visibly lights the scene  [on=53.3 off=49.9]
+debug HUD: fps 13  tick 1194  pos -1.50,0.20  draws 6 passes 1 culled 3/9  cpu 0.8ms sim 0.05ms
+PASS no console / page errors
+
+13/13 passed

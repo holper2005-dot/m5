@@ -1,0 +1,13 @@
+PASS settings panel has exactly 5 sensitivity buttons
+PASS default level is 3 and highlighted
+PASS level 1: selected and a 120 px drag turns the camera 0.252 rad
+PASS level 2: selected and a 120 px drag turns the camera 0.378 rad
+PASS level 3: selected and a 120 px drag turns the camera 0.504 rad
+PASS level 4: selected and a 120 px drag turns the camera 0.706 rad
+PASS level 5: selected and a 120 px drag turns the camera 0.958 rad
+PASS turn speed grows with every level (1<2<3<4<5)  [{1: 0.252, 2: 0.378, 3: 0.504, 4: 0.706, 5: 0.958}]
+PASS level 3 matches the old fixed speed (0.0042 rad/px)  [0.504 vs 0.504]
+PASS level is saved to localStorage  [5]
+PASS level 5 survives a restart and is applied
+
+11/11 passed

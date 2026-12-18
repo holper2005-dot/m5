@@ -1,0 +1,28 @@
+PASS all textures loaded, no fallback textures, no unknown materials  [{"floor": "ok", "ceiling": "ok", "tile": "ok", "concrete": "ok", "wall": "ok", "paper": "ok", "wood": "ok", "rug": "ok",]
+PASS audio: all sound files load in the browser  [{'total': 29, 'loaded': 29, 'missing': [], 'voices': 2, 'dropped': 0}]
+PASS texture audit: every texture has contrast, is not black/white/pink  [17 textures checked; bad=[]]
+PASS room sweep (6 rooms x 4 views): no pink, no blown-out white, no black/flat screens  [worst pink=0.0000 white=0.0094 min mean=17.1 min sd=15.7; bad=[]]
+PASS render budget: <= 110 draw calls, <= 20k triangles and <= 8 GPU passes in every view  [max draws=98, tris=12564, passes=7]
+PASS presets: shadow map 512 / 1024 / 2048 and PCF 1 / 4 / 8
+PASS presets: post-processing off on Low, on for Medium/High (more GPU passes)  [passes 2/7/7]
+PASS presets: view distance and lights differ
+PASS presets: render resolution scales with quality  [canvas widths 506/717/844]
+PASS every preset renders a lit picture
+INFO software-renderer CPU submit time per frame (ms): low=1.3, med=1.9, high=1.9
+PASS settings panel opens (touch) and shows resource diagnostics  [Графика: med · кадров/проходов 7 | Текстуры (запасные): нет | Звуки: 29/29]
+PASS tapping "Низкие" applies the Low preset to the renderer
+PASS single category change (shadows -> high) keeps the others
+PASS no console errors (ghost-free page)
+PASS forced texture failures are detected and replaced by fallback textures  [["tile", "wood"]]
+PASS geometry with a failed texture is still visible (lit, not pink/black/white)  [pink=0.0000 white=0.0000 mean=58.8 sd=26.3]
+PASS no console errors with forced failures
+PASS ghost model is rendered (translucent figure appears down the corridor)  [changed pixels in ghost area: 0.174]
+PASS hunt start: stinger plays and the hunt loop starts (separate hunt sound system)  [['wind', 'drone', 'hunt_loop']]
+PASS hunt end: loop fades out and the end sound plays
+PASS faded hunt loop voice is released afterwards
+PASS hunt flow observed: start -> (door opened by ghost) -> end  [ghost_door hunt_end hunt_start player_caught]
+INFO distinct sounds triggered in this run: ['door_creak', 'ghost_step', 'hunt_end', 'hunt_start', 'step_wood', 'sting']
+PASS ghost footsteps and other event sounds actually triggered  [['door_creak', 'ghost_step', 'hunt_end', 'hunt_start', 'step_wood', 'sting']]
+PASS no console errors on the ghost page
+
+24/24 passed

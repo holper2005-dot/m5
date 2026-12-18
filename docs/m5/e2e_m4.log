@@ -1,0 +1,18 @@
+PASS all textures and models load (no fallback texture, no unknown material)  [[]]
+PASS identical objects share GPU geometry (shapes < drawables)  [22 shapes for 34 drawables]
+PASS six rooms render lit and detailed (not black / flat)  [[]]
+PASS render budget in furnished rooms: draws <= 110, triangles <= 20000  [draws=93 tris=14712]
+INFO software-renderer CPU submit time: 1.6 ms/frame
+PASS ceiling pendant: shade/bulb glow when switched on and go dark when off  [on=75.5 off=18.1]
+PASS cannot walk through the kitchen table  [stopped at (-4.70,-2.93)]
+PASS cannot walk through the living sofa  [stopped at (-6.70,1.30)]
+PASS cannot walk through the bed  [stopped at (5.70,2.00)]
+PASS prompt names the new dresser drawer
+PASS dresser drawer opens with E and animates out
+PASS floor-lamp switch works from the touch Use button and lights the lamp
+PASS bedside lamp switch (E key)
+PASS lights off + flashlight: living room still readable with shadows  [mean=23.1]
+PASS no JavaScript errors in the furnished house
+PASS all five ghost types hunt in the live loop without errors
+
+15/15 passed

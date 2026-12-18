@@ -1,0 +1,19 @@
+== unit ==
+# tests 152
+# pass 152
+# fail 0
+== boot (+APK layout) ==
+10/10 passed
+== M2 ==
+29/29 passed
+13/13 passed
+27/27 passed
+15/15 passed
+24/24 passed
+== phone portrait 360x800 @3x ==
+27/27 passed
+== tablet 1280x800 @2x ==
+== landscape, Pointer Events unavailable (Touch Events fallback) ==
+27/27 passed
+== tablet 1280x800 @2x ==
+27/27 passed

@@ -1,0 +1,983 @@
+
+> hollow-watch@0.5.0 test
+> node tools/build.mjs && node --test "tests/unit/*.test.mjs"
+
+built web/dist/app.js, src-hash 34bd14acaca55c8c
+TAP version 13
+# Subtest: frustum culling: in front visible, behind / far to the side / beyond far plane hidden
+ok 1 - frustum culling: in front visible, behind / far to the side / beyond far plane hidden
+  ---
+  duration_ms: 1.268418
+  type: 'test'
+  ...
+# Subtest: every material used by the house level exists
+ok 2 - every material used by the house level exists
+  ---
+  duration_ms: 0.450703
+  type: 'test'
+  ...
+# Subtest: level is split into several chunks and each chunk AABB contains its vertices
+ok 3 - level is split into several chunks and each chunk AABB contains its vertices
+  ---
+  duration_ms: 58.743357
+  type: 'test'
+  ...
+# Subtest: E key sends exactly one Use pulse
+ok 4 - E key sends exactly one Use pulse
+  ---
+  duration_ms: 1.108613
+  type: 'test'
+  ...
+# Subtest: E key held down (auto-repeat) does not spam Use
+ok 5 - E key held down (auto-repeat) does not spam Use
+  ---
+  duration_ms: 0.318893
+  type: 'test'
+  ...
+# Subtest: E key is swallowed when a menu consumes it (note/inventory open)
+ok 6 - E key is swallowed when a menu consumes it (note/inventory open)
+  ---
+  duration_ms: 0.105943
+  type: 'test'
+  ...
+# Subtest: I toggles the bag hook, Escape calls the close hook
+ok 7 - I toggles the bag hook, Escape calls the close hook
+  ---
+  duration_ms: 0.108979
+  type: 'test'
+  ...
+# Subtest: WASD + Shift map to movement and sprint; releasing clears them; blur clears all
+ok 8 - WASD + Shift map to movement and sprint; releasing clears them; blur clears all
+  ---
+  duration_ms: 1.074058
+  type: 'test'
+  ...
+# Subtest: C toggles crouch; F sends one flashlight pulse
+ok 9 - C toggles crouch; F sends one flashlight pulse
+  ---
+  duration_ms: 0.144372
+  type: 'test'
+  ...
+# Subtest: while a menu is open sample(true) is neutral and discards pending pulses and look
+ok 10 - while a menu is open sample(true) is neutral and discards pending pulses and look
+  ---
+  duration_ms: 0.264566
+  type: 'test'
+  ...
+# Subtest: mobile Use button sends exactly one Use pulse per tap
+ok 11 - mobile Use button sends exactly one Use pulse per tap
+  ---
+  duration_ms: 0.249957
+  type: 'test'
+  ...
+# Subtest: mobile Use button closes menus instead of interacting when one is open
+ok 12 - mobile Use button closes menus instead of interacting when one is open
+  ---
+  duration_ms: 0.268278
+  type: 'test'
+  ...
+# Subtest: Bag button calls the bag hook; Light sends one pulse; Crouch toggles; Sprint is hold-to-run
+ok 13 - Bag button calls the bag hook; Light sends one pulse; Crouch toggles; Sprint is hold-to-run
+  ---
+  duration_ms: 0.510079
+  type: 'test'
+  ...
+# Subtest: multi-touch: stick + look + Use pressed at the same time all register
+ok 14 - multi-touch: stick + look + Use pressed at the same time all register
+  ---
+  duration_ms: 0.544491
+  type: 'test'
+  ...
+# Subtest: a second finger cannot hijack the stick; a mouse pointer is ignored by touch zones
+ok 15 - a second finger cannot hijack the stick; a mouse pointer is ignored by touch zones
+  ---
+  duration_ms: 0.197855
+  type: 'test'
+  ...
+# Subtest: finger lifted outside the zone (event only reaches the window) still releases the stick
+ok 16 - finger lifted outside the zone (event only reaches the window) still releases the stick
+  ---
+  duration_ms: 0.164386
+  type: 'test'
+  ...
+# Subtest: a stale stick (capture lost, no pointerup) is replaced by the next touch instead of blocking forever
+ok 17 - a stale stick (capture lost, no pointerup) is replaced by the next touch instead of blocking forever
+  ---
+  duration_ms: 0.106531
+  type: 'test'
+  ...
+# Subtest: window blur, page hidden and rotation release stick, look drag and held Sprint
+ok 18 - window blur, page hidden and rotation release stick, look drag and held Sprint
+  ---
+  duration_ms: 0.314127
+  type: 'test'
+  ...
+# Subtest: rapid tap spam never leaves the stick stuck
+ok 19 - rapid tap spam never leaves the stick stuck
+  ---
+  duration_ms: 2.100413
+  type: 'test'
+  ...
+# Subtest: stick radius adapts to the screen (phone vs tablet, portrait vs landscape)
+ok 20 - stick radius adapts to the screen (phone vs tablet, portrait vs landscape)
+  ---
+  duration_ms: 0.359861
+  type: 'test'
+  ...
+# Subtest: Touch Events fallback (WebView without Pointer Events): move, look, buttons and multi-touch
+ok 21 - Touch Events fallback (WebView without Pointer Events): move, look, buttons and multi-touch
+  ---
+  duration_ms: 0.37592
+  type: 'test'
+  ...
+# Subtest: Use opens and closes a door with smooth animation
+ok 22 - Use opens and closes a door with smooth animation
+  ---
+  duration_ms: 14.188713
+  type: 'test'
+  ...
+# Subtest: a closed door blocks the player; an open one lets them through
+ok 23 - a closed door blocks the player; an open one lets them through
+  ---
+  duration_ms: 33.595115
+  type: 'test'
+  ...
+# Subtest: an open door leaf is solid (cannot be walked through)
+ok 24 - an open door leaf is solid (cannot be walked through)
+  ---
+  duration_ms: 9.869701
+  type: 'test'
+  ...
+# Subtest: a door never closes onto a player standing in the doorway; it closes once they leave
+ok 25 - a door never closes onto a player standing in the doorway; it closes once they leave
+  ---
+  duration_ms: 9.269444
+  type: 'test'
+  ...
+# Subtest: every door can be passed when open (unlocked)
+ok 26 - every door can be passed when open (unlocked)
+  ---
+  duration_ms: 23.992115
+  type: 'test'
+  ...
+# Subtest: a locked door refuses to open without its key and reports why
+ok 27 - a locked door refuses to open without its key and reports why
+  ---
+  duration_ms: 1.379508
+  type: 'test'
+  ...
+# Subtest: the wrong key does not unlock a door
+ok 28 - the wrong key does not unlock a door
+  ---
+  duration_ms: 0.523453
+  type: 'test'
+  ...
+# Subtest: the right key unlocks and opens the door, and is marked used
+ok 29 - the right key unlocks and opens the door, and is marked used
+  ---
+  duration_ms: 0.735438
+  type: 'test'
+  ...
+# Subtest: the permanent front door never opens
+ok 30 - the permanent front door never opens
+  ---
+  duration_ms: 0.952532
+  type: 'test'
+  ...
+# Subtest: picking up a note stores it in the inventory and shows it
+ok 31 - picking up a note stores it in the inventory and shows it
+  ---
+  duration_ms: 0.823698
+  type: 'test'
+  ...
+# Subtest: drawer contents can only be taken after the drawer is open
+ok 32 - drawer contents can only be taken after the drawer is open
+  ---
+  duration_ms: 1.486906
+  type: 'test'
+  ...
+# Subtest: light switches toggle their lights
+ok 33 - light switches toggle their lights
+  ---
+  duration_ms: 0.66464
+  type: 'test'
+  ...
+# Subtest: two players: items are taken by one player only; inventories are separate
+ok 34 - two players: items are taken by one player only; inventories are separate
+  ---
+  duration_ms: 0.595236
+  type: 'test'
+  ...
+# Subtest: interaction respects reach distance
+ok 35 - interaction respects reach distance
+  ---
+  duration_ms: 0.291239
+  type: 'test'
+  ...
+# Subtest: interaction needs the object to be in front of the player
+ok 36 - interaction needs the object to be in front of the player
+  ---
+  duration_ms: 0.214614
+  type: 'test'
+  ...
+# Subtest: walls block interaction (switch on the far side of a wall is not usable)
+ok 37 - walls block interaction (switch on the far side of a wall is not usable)
+  ---
+  duration_ms: 0.200043
+  type: 'test'
+  ...
+# Subtest: a closed door blocks the view of things behind it
+ok 38 - a closed door blocks the view of things behind it
+  ---
+  duration_ms: 0.163379
+  type: 'test'
+  ...
+# Subtest: house level data is structurally valid (unique ids, key/door links, containers)
+ok 39 - house level data is structurally valid (unique ids, key/door links, containers)
+  ---
+  duration_ms: 1.393393
+  type: 'test'
+  ...
+# Subtest: validator detects duplicate ids and broken links
+ok 40 - validator detects duplicate ids and broken links
+  ---
+  duration_ms: 1.118037
+  type: 'test'
+  ...
+# Subtest: the five requested rooms exist and the spawn point is free
+ok 41 - the five requested rooms exist and the spawn point is free
+  ---
+  duration_ms: 0.860114
+  type: 'test'
+  ...
+# Subtest: every room (and every door side) is geometrically reachable from the spawn
+ok 42 - every room (and every door side) is geometrically reachable from the spawn
+  ---
+  duration_ms: 34.395133
+  type: 'test'
+  ...
+# Subtest: door pose: closed leaf fills the opening, open leaf swings clear of it
+ok 43 - door pose: closed leaf fills the opening, open leaf swings clear of it
+  ---
+  duration_ms: 0.337268
+  type: 'test'
+  ...
+# Subtest: random full-speed walking never ends inside walls, furniture or door leaves
+ok 44 - random full-speed walking never ends inside walls, furniture or door leaves
+  ---
+  duration_ms: 73.546244
+  type: 'test'
+  ...
+# Subtest: deterministic with interactions: same inputs -> same hash
+ok 45 - deterministic with interactions: same inputs -> same hash
+  ---
+  duration_ms: 122.037375
+  type: 'test'
+  ...
+# Subtest: object ids are unique and snapshots list every object, sorted
+ok 46 - object ids are unique and snapshots list every object, sorted
+  ---
+  duration_ms: 0.769497
+  type: 'test'
+  ...
+# Subtest: object state is part of the snapshot and survives a JSON round trip
+ok 47 - object state is part of the snapshot and survives a JSON round trip
+  ---
+  duration_ms: 0.721042
+  type: 'test'
+  ...
+# Subtest: state changes alter the hash (doors, locks, inventory)
+ok 48 - state changes alter the hash (doors, locks, inventory)
+  ---
+  duration_ms: 1.876693
+  type: 'test'
+  ...
+# Subtest: restore() rebuilds an identical simulation that continues identically
+ok 49 - restore() rebuilds an identical simulation that continues identically
+  ---
+  duration_ms: 27.450996
+  type: 'test'
+  ...
+# Subtest: item locations in the snapshot reflect pickups
+ok 50 - item locations in the snapshot reflect pickups
+  ---
+  duration_ms: 0.365784
+  type: 'test'
+  ...
+# Subtest: every file referenced by the manifest exists and is a valid 22.05 kHz mono 16-bit WAV
+ok 51 - every file referenced by the manifest exists and is a valid 22.05 kHz mono 16-bit WAV
+  ---
+  duration_ms: 14.412773
+  type: 'test'
+  ...
+# Subtest: sounds are distinct (no two files share content) and every bus exists
+ok 52 - sounds are distinct (no two files share content) and every bus exists
+  ---
+  duration_ms: 5.251073
+  type: 'test'
+  ...
+# Subtest: loop files are seamless (start and end sample are close)
+ok 53 - loop files are seamless (start and end sample are close)
+  ---
+  duration_ms: 3.107407
+  type: 'test'
+  ...
+# Subtest: loading: all sounds load; missing files and decode errors are reported, never thrown
+ok 54 - loading: all sounds load; missing files and decode errors are reported, never thrown
+  ---
+  duration_ms: 3.259522
+  type: 'test'
+  ...
+# Subtest: a missing sound is skipped silently; a variant group falls back to the files that exist
+ok 55 - a missing sound is skipped silently; a variant group falls back to the files that exist
+  ---
+  duration_ms: 0.934832
+  type: 'test'
+  ...
+# Subtest: 3D: gain falls with distance, source is panned by position, listener follows yaw
+ok 56 - 3D: gain falls with distance, source is panned by position, listener follows yaw
+  ---
+  duration_ms: 1.823234
+  type: 'test'
+  ...
+# Subtest: walls muffle sound (low-pass + quieter)
+ok 57 - walls muffle sound (low-pass + quieter)
+  ---
+  duration_ms: 0.976649
+  type: 'test'
+  ...
+# Subtest: voice limits: per-sound max, minimum gap, global cap with priority stealing
+ok 58 - voice limits: per-sound max, minimum gap, global cap with priority stealing
+  ---
+  duration_ms: 5.196866
+  type: 'test'
+  ...
+# Subtest: variants alternate; fades are smooth (non-zero time constants)
+ok 59 - variants alternate; fades are smooth (non-zero time constants)
+  ---
+  duration_ms: 2.2788
+  type: 'test'
+  ...
+# Subtest: events -> distinct sounds (doors, keys, hunt start/end loop, every paranormal kind)
+ok 60 - events -> distinct sounds (doors, keys, hunt start/end loop, every paranormal kind)
+  ---
+  duration_ms: 2.736494
+  type: 'test'
+  ...
+# Subtest: player footsteps follow the floor type, speed and crouch
+ok 61 - player footsteps follow the floor type, speed and crouch
+  ---
+  duration_ms: 29.020877
+  type: 'test'
+  ...
+# Subtest: audio never changes the simulation: hash is identical with and without the director
+ok 62 - audio never changes the simulation: hash is identical with and without the director
+  ---
+  duration_ms: 191.66429
+  type: 'test'
+  ...
+# \# sim tick cost: 0.011 ms (this machine, not an Android device)
+# Subtest: ghost exists only in levels with a room graph; starts idle, hidden, outside the spawn room
+ok 63 - ghost exists only in levels with a room graph; starts idle, hidden, outside the spawn room
+  ---
+  duration_ms: 2.183172
+  type: 'test'
+  ...
+# Subtest: state machine: only legal transitions, visibility matches state, position always valid (10 simulated minutes, 4 seeds)
+ok 64 - state machine: only legal transitions, visibility matches state, position always valid (10 simulated minutes, 4 seeds)
+  ---
+  duration_ms: 1054.52556
+  type: 'test'
+  ...
+# Subtest: movement: speed never exceeds the state limit; ghost walks to another room and opens the door itself
+ok 65 - movement: speed never exceeds the state limit; ghost walks to another room and opens the door itself
+  ---
+  duration_ms: 16.605021
+  type: 'test'
+  ...
+# Subtest: locked doors stop the ghost; after unlocking it can enter
+ok 66 - locked doors stop the ghost; after unlocking it can enter
+  ---
+  duration_ms: 76.979755
+  type: 'test'
+  ...
+# Subtest: detection: sight range, walls block sight, noise is heard through walls
+ok 67 - detection: sight range, walls block sight, noise is heard through walls
+  ---
+  duration_ms: 1.632489
+  type: 'test'
+  ...
+# Subtest: sprinting is heard through walls and makes the ghost investigate; sight in the same room can make it manifest
+ok 68 - sprinting is heard through walls and makes the ghost investigate; sight in the same room can make it manifest
+  ---
+  duration_ms: 6.26811
+  type: 'test'
+  ...
+# Subtest: hunt: starts on its timer, chases through doors, catches a visible player and ends in cooldown
+ok 69 - hunt: starts on its timer, chases through doors, catches a visible player and ends in cooldown
+  ---
+  duration_ms: 6.77771
+  type: 'test'
+  ...
+# Subtest: hunt: a player behind a locked door cannot be caught; hunt ends on its own, then roaming resumes
+ok 70 - hunt: a player behind a locked door cannot be caught; hunt ends on its own, then roaming resumes
+  ---
+  duration_ms: 10.105079
+  type: 'test'
+  ...
+# Subtest: paranormal events: variety, spacing and no immediate repeats
+ok 71 - paranormal events: variety, spacing and no immediate repeats
+  ---
+  duration_ms: 881.233973
+  type: 'test'
+  ...
+# Subtest: paranormal effects change the world: doors move, lights flicker then recover, thrown items land on free floor
+ok 72 - paranormal effects change the world: doors move, lights flicker then recover, thrown items land on free floor
+  ---
+  duration_ms: 53.57105
+  type: 'test'
+  ...
+# Subtest: hunt start flickers every light
+ok 73 - hunt start flickers every light
+  ---
+  duration_ms: 0.411985
+  type: 'test'
+  ...
+# Subtest: deterministic: same seed + inputs -> identical ghost, events and hash; other seed differs
+ok 74 - deterministic: same seed + inputs -> identical ghost, events and hash; other seed differs
+  ---
+  duration_ms: 72.565888
+  type: 'test'
+  ...
+# Subtest: ghost state is in the snapshot, survives JSON, and restore() continues identically
+ok 75 - ghost state is in the snapshot, survives JSON, and restore() continues identically
+  ---
+  duration_ms: 102.133161
+  type: 'test'
+  ...
+# Subtest: changing the ghost state changes the hash
+ok 76 - changing the ghost state changes the hash
+  ---
+  duration_ms: 0.671321
+  type: 'test'
+  ...
+# Subtest: CPU budget: a simulation tick with ghost + objects stays far below the 16.7 ms frame budget
+ok 77 - CPU budget: a simulation tick with ghost + objects stays far below the 16.7 ms frame budget
+  ---
+  duration_ms: 69.506147
+  type: 'test'
+  ...
+# Subtest: presets resolve to different real render parameters (shadows, view distance, effects, lighting)
+ok 78 - presets resolve to different real render parameters (shadows, view distance, effects, lighting)
+  ---
+  duration_ms: 1.712406
+  type: 'test'
+  ...
+# Subtest: each category changes only its own parameters
+ok 79 - each category changes only its own parameters
+  ---
+  duration_ms: 0.495418
+  type: 'test'
+  ...
+# Subtest: device defaults: phones start on medium with auto-downgrade, desktops on high
+ok 80 - device defaults: phones start on medium with auto-downgrade, desktops on high
+  ---
+  duration_ms: 0.129587
+  type: 'test'
+  ...
+# Subtest: saved settings: garbage is rejected, ranges clamped, valid values kept
+ok 81 - saved settings: garbage is rejected, ranges clamped, valid values kept
+  ---
+  duration_ms: 0.26361
+  type: 'test'
+  ...
+# Subtest: auto quality: sustained slow frames step quality down (effects first), spikes and fast frames do not
+ok 82 - auto quality: sustained slow frames step quality down (effects first), spikes and fast frames do not
+  ---
+  duration_ms: 1.47173
+  type: 'test'
+  ...
+# Subtest: auto quality: never goes below the floor, ignores tab-switch hitches
+ok 83 - auto quality: never goes below the floor, ignores tab-switch hitches
+  ---
+  duration_ms: 1.180619
+  type: 'test'
+  ...
+# Subtest: every material used anywhere has a definition, a fallback colour and valid fields
+ok 84 - every material used anywhere has a definition, a fallback colour and valid fields
+  ---
+  duration_ms: 0.443575
+  type: 'test'
+  ...
+# Subtest: unknown materials fall back to a visible neutral material instead of crashing or vanishing
+ok 85 - unknown materials fall back to a visible neutral material instead of crashing or vanishing
+  ---
+  duration_ms: 0.700595
+  type: 'test'
+  ...
+# Subtest: UV mapping: uniform texel density on every face (no stretched textures), finite, non-degenerate
+ok 86 - UV mapping: uniform texel density on every face (no stretched textures), finite, non-degenerate
+  ---
+  duration_ms: 84.618785
+  type: 'test'
+  ...
+# Subtest: materials sharing a texture are merged into one mesh: far fewer draw batches than materials
+ok 87 - materials sharing a texture are merged into one mesh: far fewer draw batches than materials
+  ---
+  duration_ms: 61.327598
+  type: 'test'
+  ...
+# Subtest: no visible z-fighting: no coplanar overlapping faces of different materials (hidden floor/ceiling-plane faces excluded)
+ok 88 - no visible z-fighting: no coplanar overlapping faces of different materials (hidden floor/ceiling-plane faces excluded)
+  ---
+  duration_ms: 1259.79301
+  type: 'test'
+  ...
+# Subtest: the shipped bundle is up to date with web/src (run `npm run build` after editing sources)
+ok 89 - the shipped bundle is up to date with web/src (run `npm run build` after editing sources)
+  ---
+  duration_ms: 6.895152
+  type: 'test'
+  ...
+# Subtest: the bundle is plain ES2017 script code (parses with ecmaVersion 2017: no ??, ?., ||=, class fields, optional catch)
+ok 90 - the bundle is plain ES2017 script code (parses with ecmaVersion 2017: no ??, ?., ||=, class fields, optional catch)
+  ---
+  duration_ms: 283.708838
+  type: 'test'
+  ...
+# Subtest: the detector is meaningful: the un-bundled sources DO use syntax that old WebViews cannot parse
+ok 91 - the detector is meaningful: the un-bundled sources DO use syntax that old WebViews cannot parse
+  ---
+  duration_ms: 4.971321
+  type: 'test'
+  ...
+# Subtest: sources avoid runtime APIs missing from older WebViews (replaceChildren, flatMap, fromEntries, .at(), structuredClone, hasOwn, replaceAll, matchAll)
+ok 92 - sources avoid runtime APIs missing from older WebViews (replaceChildren, flatMap, fromEntries, .at(), structuredClone, hasOwn, replaceAll, matchAll)
+  ---
+  duration_ms: 2.434244
+  type: 'test'
+  ...
+# Subtest: index.html loads the classic bundle (not a module) behind a visible boot guard
+ok 93 - index.html loads the classic bundle (not a module) behind a visible boot guard
+  ---
+  duration_ms: 3.683352
+  type: 'test'
+  ...
+# \# M4 sim tick cost: 0.009 ms (this machine, not an Android device)
+# Subtest: five ghost types exist; the type is random per game (all appear over many seeds), forced types are honoured, and it is saved in snapshots
+ok 94 - five ghost types exist; the type is random per game (all appear over many seeds), forced types are honoured, and it is saved in snapshots
+  ---
+  duration_ms: 21.202142
+  type: 'test'
+  ...
+# Subtest: types differ in behaviour parameters: event preferences, hunt frequency/length/speed, senses, doors
+ok 95 - types differ in behaviour parameters: event preferences, hunt frequency/length/speed, senses, doors
+  ---
+  duration_ms: 0.543959
+  type: 'test'
+  ...
+# Subtest: a demon hunts far more often than a spirit (30 simulated minutes x 6 seeds)
+ok 96 - a demon hunts far more often than a spirit (30 simulated minutes x 6 seeds)
+  ---
+  duration_ms: 3243.188287
+  type: 'test'
+  ...
+# Subtest: a wraith passes closed doors without opening them; a spirit opens them
+ok 97 - a wraith passes closed doors without opening them; a spirit opens them
+  ---
+  duration_ms: 15.111524
+  type: 'test'
+  ...
+# Subtest: senses: banshees hear sprinting through walls from further away; crouching makes the player quieter
+ok 98 - senses: banshees hear sprinting through walls from further away; crouching makes the player quieter
+  ---
+  duration_ms: 2.050022
+  type: 'test'
+  ...
+# Subtest: noise: opening a door near the ghost draws it to the spot and raises awareness; far away nothing happens
+ok 99 - noise: opening a door near the ghost draws it to the spot and raises awareness; far away nothing happens
+  ---
+  duration_ms: 1.216569
+  type: 'test'
+  ...
+# Subtest: awareness rises when the player is seen, decays when not, and speeds up the next hunt
+ok 100 - awareness rises when the player is seen, decays when not, and speeds up the next hunt
+  ---
+  duration_ms: 20.436582
+  type: 'test'
+  ...
+# Subtest: natural movement: smooth turning, no speed spikes, goals on free floor, paths walk round furniture
+ok 101 - natural movement: smooth turning, no speed spikes, goals on free floor, paths walk round furniture
+  ---
+  duration_ms: 806.603617
+  type: 'test'
+  ...
+# Subtest: hunt search: when the player cannot be reached the ghost searches several rooms nearest-first, then gives up
+ok 102 - hunt search: when the player cannot be reached the ghost searches several rooms nearest-first, then gives up
+  ---
+  duration_ms: 3.423478
+  type: 'test'
+  ...
+# Subtest: the ghost interacts with the new furniture and lamps (drawers, switches) and throws loose items
+ok 103 - the ghost interacts with the new furniture and lamps (drawers, switches) and throws loose items
+  ---
+  duration_ms: 1383.761736
+  type: 'test'
+  ...
+# Subtest: determinism with all types and the new AI: same seed -> same hash, 6 seeds x 5 types
+ok 104 - determinism with all types and the new AI: same seed -> same hash, 6 seeds x 5 types
+  ---
+  duration_ms: 494.964172
+  type: 'test'
+  ...
+# Subtest: CPU budget with the furnished house: tick (player + doors + ghost + line of sight) stays tiny
+ok 105 - CPU budget with the furnished house: tick (player + doors + ghost + line of sight) stays tiny
+  ---
+  duration_ms: 71.403568
+  type: 'test'
+  ...
+# Subtest: every prop is volumetric (several boxes), valid, and carries exactly one collision proxy
+ok 106 - every prop is volumetric (several boxes), valid, and carries exactly one collision proxy
+  ---
+  duration_ms: 1.305744
+  type: 'test'
+  ...
+# Subtest: table: four legs reach the floor and carry the top; chair has seat, four legs and a backrest; they are joined
+ok 107 - table: four legs reach the floor and carry the top; chair has seat, four legs and a backrest; they are joined
+  ---
+  duration_ms: 0.347594
+  type: 'test'
+  ...
+# Subtest: sofa has arms, back and several cushions; bed has frame, headboard, mattress, pillows; wardrobe has two doors with handles
+ok 108 - sofa has arms, back and several cushions; bed has frame, headboard, mattress, pillows; wardrobe has two doors with handles
+  ---
+  duration_ms: 0.293543
+  type: 'test'
+  ...
+# Subtest: light fixtures: attached to the ceiling or wall, bulbs sit inside their shade/housing, light position is at the bulbs
+ok 109 - light fixtures: attached to the ceiling or wall, bulbs sit inside their shade/housing, light position is at the bulbs
+  ---
+  duration_ms: 0.677843
+  type: 'test'
+  ...
+# Subtest: wall plates: switch = frame + rocker button, socket = plate + two holes; wall props protrude from the wall by a few centimetres
+ok 110 - wall plates: switch = frame + rocker button, socket = plate + two holes; wall props protrude from the wall by a few centimetres
+  ---
+  duration_ms: 0.206513
+  type: 'test'
+  ...
+# Subtest: place() rotates props by quarter turns and keeps them on the floor
+ok 111 - place() rotates props by quarter turns and keeps them on the floor
+  ---
+  duration_ms: 0.14869
+  type: 'test'
+  ...
+# Subtest: house audit: nothing floats, everything is inside the house, nothing is stuck in a wall
+ok 112 - house audit: nothing floats, everything is inside the house, nothing is stuck in a wall
+  ---
+  duration_ms: 2.029246
+  type: 'test'
+  ...
+# Subtest: loose items rest on a real surface; drawer items rest on their tray
+ok 113 - loose items rest on a real surface; drawer items rest on their tray
+  ---
+  duration_ms: 0.478081
+  type: 'test'
+  ...
+# Subtest: every light has a visible fixture with a bulb, the bulb is at the light, and each room with a switch has one
+ok 114 - every light has a visible fixture with a bulb, the bulb is at the light, and each room with a switch has one
+  ---
+  duration_ms: 0.29823
+  type: 'test'
+  ...
+# Subtest: switches are real: plate + tilting rocker; lamp switches sit on the lamp; plates are flush with a wall
+ok 115 - switches are real: plate + tilting rocker; lamp switches sit on the lamp; plates are flush with a wall
+  ---
+  duration_ms: 0.466601
+  type: 'test'
+  ...
+# Subtest: detail and performance budgets: triangles, boxes, drawers, shared geometry
+ok 116 - detail and performance budgets: triangles, boxes, drawers, shared geometry
+  ---
+  duration_ms: 0.211614
+  type: 'test'
+  ...
+# Subtest: every furniture proxy blocks the player from every open side (walk straight into it)
+ok 117 - every furniture proxy blocks the player from every open side (walk straight into it)
+  ---
+  duration_ms: 74.257345
+  type: 'test'
+  ...
+# Subtest: all drawers can be opened and closed from the front, and their state is saved in snapshots
+ok 118 - all drawers can be opened and closed from the front, and their state is saved in snapshots
+  ---
+  duration_ms: 12.720052
+  type: 'test'
+  ...
+# Subtest: lamp and wall switches toggle their lights; the new lamps are separate lights
+ok 119 - lamp and wall switches toggle their lights; the new lamps are separate lights
+  ---
+  duration_ms: 2.21529
+  type: 'test'
+  ...
+# Subtest: switch rockers tilt with their state; identical objects share one shape; fixtures are drawables
+ok 120 - switch rockers tilt with their state; identical objects share one shape; fixtures are drawables
+  ---
+  duration_ms: 0.863061
+  type: 'test'
+  ...
+# Subtest: git does not ignore any file the APK needs (web/dist/app.js used to be ignored by "dist/")
+ok 121 - git does not ignore any file the APK needs (web/dist/app.js used to be ignored by "dist/")
+  ---
+  duration_ms: 47.60473
+  type: 'test'
+  ...
+# Subtest: Gradle packages the repository /web folder itself as the APK assets (no generated copy that may be skipped)
+ok 122 - Gradle packages the repository /web folder itself as the APK assets (no generated copy that may be skipped)
+  ---
+  duration_ms: 0.53413
+  type: 'test'
+  ...
+# Subtest: the build fails (instead of producing a black-screen APK) when the game files are missing
+ok 123 - the build fails (instead of producing a black-screen APK) when the game files are missing
+  ---
+  duration_ms: 0.192317
+  type: 'test'
+  ...
+# Subtest: WebView URL, asset loader prefix and the files in /web agree
+ok 124 - WebView URL, asset loader prefix and the files in /web agree
+  ---
+  duration_ms: 1.665117
+  type: 'test'
+  ...
+# Subtest: workflow: installs dev tools before npm test, builds the APK independently, verifies its contents, uploads it, no web deployment
+ok 125 - workflow: installs dev tools before npm test, builds the APK independently, verifies its contents, uploads it, no web deployment
+  ---
+  duration_ms: 1.167508
+  type: 'test'
+  ...
+# Subtest: versions agree (package.json, Gradle)
+ok 126 - versions agree (package.json, Gradle)
+  ---
+  duration_ms: 0.237806
+  type: 'test'
+  ...
+# Subtest: verify-apk.sh accepts an APK that contains the game
+ok 127 - verify-apk.sh accepts an APK that contains the game
+  ---
+  duration_ms: 142.384396
+  type: 'test'
+  ...
+# Subtest: verify-apk.sh rejects: missing index.html, missing app.js, missing sound, stale app.js, old assets/www layout, empty APK
+ok 128 - verify-apk.sh rejects: missing index.html, missing app.js, missing sound, stale app.js, old assets/www layout, empty APK
+  ---
+  duration_ms: 745.143463
+  type: 'test'
+  ...
+# Subtest: round primitives: finite data, unit normals, valid indices, vertices inside the declared bounding box
+ok 129 - round primitives: finite data, unit normals, valid indices, vertices inside the declared bounding box
+  ---
+  duration_ms: 2.062194
+  type: 'test'
+  ...
+# Subtest: round primitives: triangles face outward (winding agrees with the vertex normals) and none are degenerate
+ok 130 - round primitives: triangles face outward (winding agrees with the vertex normals) and none are degenerate
+  ---
+  duration_ms: 0.995448
+  type: 'test'
+  ...
+# Subtest: place() moves and rotates round parts with the box parts
+ok 131 - place() moves and rotates round parts with the box parts
+  ---
+  duration_ms: 0.356589
+  type: 'test'
+  ...
+# Subtest: every light fixture has a ceiling/wall mount, round glowing parts, and its light sits inside the lit part
+ok 132 - every light fixture has a ceiling/wall mount, round glowing parts, and its light sits inside the lit part
+  ---
+  duration_ms: 0.234916
+  type: 'test'
+  ...
+# Subtest: quality tiers: Mobile (low/med) vs High differ in room shadows, HDR post, AA and flashlight reach; low has none of the heavy passes
+ok 133 - quality tiers: Mobile (low/med) vs High differ in room shadows, HDR post, AA and flashlight reach; low has none of the heavy passes
+  ---
+  duration_ms: 0.359049
+  type: 'test'
+  ...
+# Subtest: five sensitivity levels, strictly increasing, level 3 = current speed
+ok 134 - five sensitivity levels, strictly increasing, level 3 = current speed
+  ---
+  duration_ms: 0.75972
+  type: 'test'
+  ...
+# Subtest: default is 3; invalid values fall back to 3; valid levels survive save/load
+ok 135 - default is 3; invalid values fall back to 3; valid levels survive save/load
+  ---
+  duration_ms: 0.568021
+  type: 'test'
+  ...
+# Subtest: presets, categories and auto-quality do not reset sensitivity
+ok 136 - presets, categories and auto-quality do not reset sensitivity
+  ---
+  duration_ms: 0.197455
+  type: 'test'
+  ...
+# Subtest: look speed scales with the chosen level, for touch and mouse alike
+ok 137 - look speed scales with the chosen level, for touch and mouse alike
+  ---
+  duration_ms: 1.566179
+  type: 'test'
+  ...
+# Subtest: identity multiply keeps matrix
+ok 138 - identity multiply keeps matrix
+  ---
+  duration_ms: 0.923717
+  type: 'test'
+  ...
+# Subtest: perspective maps near/far planes to NDC -1/+1
+ok 139 - perspective maps near/far planes to NDC -1/+1
+  ---
+  duration_ms: 0.266398
+  type: 'test'
+  ...
+# Subtest: lookAt puts the eye at the origin and the target on -Z
+ok 140 - lookAt puts the eye at the origin and the target on -Z
+  ---
+  duration_ms: 0.180006
+  type: 'test'
+  ...
+# Subtest: view-projection composes in the right order
+ok 141 - view-projection composes in the right order
+  ---
+  duration_ms: 0.142713
+  type: 'test'
+  ...
+# Subtest: spawn is not inside any collider
+ok 142 - spawn is not inside any collider
+  ---
+  duration_ms: 1.476515
+  type: 'test'
+  ...
+# Subtest: walking forward reaches walk speed and moves along the facing (+X)
+ok 143 - walking forward reaches walk speed and moves along the facing (+X)
+  ---
+  duration_ms: 2.832803
+  type: 'test'
+  ...
+# Subtest: diagonal input is not faster than straight
+ok 144 - diagonal input is not faster than straight
+  ---
+  duration_ms: 0.498546
+  type: 'test'
+  ...
+# Subtest: sprint speed only when moving forward
+ok 145 - sprint speed only when moving forward
+  ---
+  duration_ms: 3.240714
+  type: 'test'
+  ...
+# Subtest: stamina drains, exhausts, blocks sprint, then recovers
+ok 146 - stamina drains, exhausts, blocks sprint, then recovers
+  ---
+  duration_ms: 5.112822
+  type: 'test'
+  ...
+# Subtest: crouch lowers the camera, slows movement and disables sprint
+ok 147 - crouch lowers the camera, slows movement and disables sprint
+  ---
+  duration_ms: 0.652473
+  type: 'test'
+  ...
+# Subtest: pitch is clamped, yaw wraps, NaN/Infinity input is ignored
+ok 148 - pitch is clamped, yaw wraps, NaN/Infinity input is ignored
+  ---
+  duration_ms: 0.326846
+  type: 'test'
+  ...
+# Subtest: walls stop the player at wall - radius
+ok 149 - walls stop the player at wall - radius
+  ---
+  duration_ms: 1.532702
+  type: 'test'
+  ...
+# Subtest: furniture blocks the player
+ok 150 - furniture blocks the player
+  ---
+  duration_ms: 1.168985
+  type: 'test'
+  ...
+# Subtest: the 1 m doorway is passable
+ok 151 - the 1 m doorway is passable
+  ---
+  duration_ms: 0.624746
+  type: 'test'
+  ...
+# Subtest: the doorway lintel/wall blocks off-centre approach
+ok 152 - the doorway lintel/wall blocks off-centre approach
+  ---
+  duration_ms: 0.493977
+  type: 'test'
+  ...
+# Subtest: sliding along a wall keeps the tangential motion
+ok 153 - sliding along a wall keeps the tangential motion
+  ---
+  duration_ms: 0.41274
+  type: 'test'
+  ...
+# Subtest: same seed -> same sequence; different seed -> different
+ok 154 - same seed -> same sequence; different seed -> different
+  ---
+  duration_ms: 1.255723
+  type: 'test'
+  ...
+# Subtest: range/int stay within bounds and cover the interval
+ok 155 - range/int stay within bounds and cover the interval
+  ---
+  duration_ms: 4.05832
+  type: 'test'
+  ...
+# Subtest: same inputs -> identical state hash (deterministic)
+ok 156 - same inputs -> identical state hash (deterministic)
+  ---
+  duration_ms: 25.649211
+  type: 'test'
+  ...
+# Subtest: player insertion order does not change the result
+ok 157 - player insertion order does not change the result
+  ---
+  duration_ms: 1.334908
+  type: 'test'
+  ...
+# Subtest: players are independent (no cross effects)
+ok 158 - players are independent (no cross effects)
+  ---
+  duration_ms: 0.596558
+  type: 'test'
+  ...
+# Subtest: flashlight toggles once per pulse and emits events; interact emits event
+ok 159 - flashlight toggles once per pulse and emits events; interact emits event
+  ---
+  duration_ms: 1.017363
+  type: 'test'
+  ...
+# Subtest: snapshot survives a JSON round trip (network-ready)
+ok 160 - snapshot survives a JSON round trip (network-ready)
+  ---
+  duration_ms: 1.409217
+  type: 'test'
+  ...
+# Subtest: duplicate player ids are rejected
+ok 161 - duplicate player ids are rejected
+  ---
+  duration_ms: 0.396265
+  type: 'test'
+  ...
+1..161
+# tests 161
+# suites 0
+# pass 161
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 16261.690651

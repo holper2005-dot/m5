@@ -1,0 +1,32 @@
+PASS WebGL2 + house level boots
+PASS hallway renders (lit, has contrast)  [mean=45.3 std=34.4]
+PASS frustum culling skips chunks  [culled 8/62, draws 102]
+PASS prompt shows action + object name  [Открыть — Дверь в гостиную]
+PASS E key opens the door fully
+PASS door animates smoothly (many intermediate poses, monotonic)  [37 intermediate ticks]
+PASS walked through the open door into the living room  [x=-3.70]
+PASS locked door prompt  [Заперто — Дверь в спальню]
+PASS Use button (touch) on locked door -> toast names the key  [Заперто. Нужен ключ: «Ключ от спальни»]
+PASS locked door stays closed and locked
+PASS cannot walk through the locked door  [x=1.18]
+PASS note pickup opens the reader with its text  [Дорогу в спальню ищи на кухне. Ключ лежи]
+PASS E closes the note and does not trigger another interaction
+PASS key is takeable once the drawer is open  [Взять — Ключ от спальни]
+PASS found key appears in the keys row  [Ключ от спальни]
+PASS inventory (I key) lists the key and the note
+PASS player input is blocked while the inventory is open
+PASS Bag button (touch) closes the inventory
+PASS prompt switches to "open with key"  [Открыть ключом — Дверь в спальню]
+PASS Use button unlocks + opens; key shows as used
+PASS entered the bedroom through the unlocked door  [x=4.34]
+PASS nightstand yields key + note; tapping the note closes it
+PASS second key unlocks the storage door
+PASS walked into the storage room  [z=-4.51]
+PASS full chain completed: 2 keys + 4 notes collected  [['item.note.living', 'item.key.bedroom', 'item.key.storage', 'item.note.bedroom', 'item.note.storage', 'item.note.bath']]
+PASS front door refuses to open with an explanation
+PASS light switch toggles the room light (screen gets darker)  [on=29.0 off=22.4]
+PASS multi-touch: holding the stick while pressing Use still opens the door  [target=1 dx=-1.71]
+debug HUD: fps 14  tick 3562  pos -0.81,2.50  draws 39 passes 2 culled 33/62  cpu 1.1ms sim 0.10ms
+PASS no console / page errors
+
+29/29 passed

@@ -1,0 +1,25 @@
+== unit ==
+# \# sim tick cost: 0.005 ms (this machine, not an Android device)
+# \# M4 sim tick cost: 0.016 ms (this machine, not an Android device)
+# tests 144
+# pass 144
+# fail 0
+== boot ==
+6/6 passed
+== M1 ==
+13/13 passed
+== M2 ==
+29/29 passed
+== M3 ==
+24/24 passed
+== M4 ==
+INFO software-renderer CPU submit time: 1.1 ms/frame
+15/15 passed
+== phone landscape 800x360 @3x ==
+27/27 passed
+== phone portrait 360x800 @3x ==
+27/27 passed
+== tablet 1280x800 @2x ==
+27/27 passed
+== landscape, Pointer Events unavailable (Touch Events fallback) ==
+27/27 passed

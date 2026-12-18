@@ -1,0 +1,16 @@
+PASS [low] no GL error, no fallback textures/materials, no renderer warnings  [{'err': 0, 'hdr': False, 'post': False, 'room': 0, 'warn': [], 'tex': [], 'mat': [], 'passes': 1, 'draws': 90, 'tris': 13124, 'roomDrawn': 0}]
+PASS [low] HDR pipeline = False; room-shadow map = {low:off, med:512, high:1024}  [hdr=False room=0]
+PASS [low] no room-shadow pass  [drawn 0 passes 1]
+PASS [low] no JavaScript/console errors while touring rooms  [[]]
+PASS [med] no GL error, no fallback textures/materials, no renderer warnings  [{'err': 0, 'hdr': True, 'post': True, 'room': 512, 'warn': [], 'tex': [], 'mat': [], 'passes': 6, 'draws': 90, 'tris': 13124, 'roomDrawn': 6}]
+PASS [med] HDR pipeline = True; room-shadow map = {low:off, med:512, high:1024}  [hdr=True room=512]
+PASS [med] ceiling-lamp shadow pass drawn in the hall  [drawn 6 passes 6]
+PASS [med] no JavaScript/console errors while touring rooms  [[]]
+PASS [high] no GL error, no fallback textures/materials, no renderer warnings  [{'err': 0, 'hdr': True, 'post': True, 'room': 1024, 'warn': [], 'tex': [], 'mat': [], 'passes': 7, 'draws': 90, 'tris': 13124, 'roomDrawn': 11}]
+PASS [high] HDR pipeline = True; room-shadow map = {low:off, med:512, high:1024}  [hdr=True room=1024]
+PASS [high] ceiling-lamp shadow pass drawn in the hall  [drawn 11 passes 7]
+PASS [high] no JavaScript/console errors while touring rooms  [[]]
+PASS hall switch toggles the real light (scene brightness changes)  [on 52.4 off 12.5]
+PASS every light fixture is built from round geometry (bulbs/shades), not flat boxes  [[3, 5, 2, 2, 2, 3, 3]]
+
+14/14 passed

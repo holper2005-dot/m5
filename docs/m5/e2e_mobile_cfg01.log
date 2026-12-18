@@ -1,0 +1,66 @@
+
+== phone landscape 800x360 @3x ==
+PASS [phone landscape] start overlay is shown and a tap dismisses it
+PASS [phone landscape] nothing blocks the touch zones (hit-test grid)  [[]]
+PASS [phone landscape] stick forward: player moves that way (smooth, <= walk speed)  [dx=0.00 dz=-1.29 speed=1.70]
+PASS [phone landscape] stick backward: player moves that way (smooth, <= walk speed)  [dx=0.00 dz=1.58 speed=1.70]
+PASS [phone landscape] stick left: player moves that way (smooth, <= walk speed)  [dx=-0.85 dz=0.00 speed=1.70]
+PASS [phone landscape] stick right: player moves that way (smooth, <= walk speed)  [dx=0.85 dz=0.00 speed=1.70]
+PASS [phone landscape] stick forward-right: player moves that way (smooth, <= walk speed)  [dx=0.85 dz=-1.12 speed=1.70]
+PASS [phone landscape] stick forward-left: player moves that way (smooth, <= walk speed)  [dx=-0.85 dz=-1.02 speed=1.70]
+PASS [phone landscape] stick back-right: player moves that way (smooth, <= walk speed)  [dx=0.85 dz=1.20 speed=1.70]
+PASS [phone landscape] stick back-left: player moves that way (smooth, <= walk speed)  [dx=-0.85 dz=1.50 speed=1.70]
+PASS [phone landscape] releasing the finger always stops movement (no stuck stick)  [vec=[0, 0] speed=0.00]
+PASS [phone landscape] four fingers at once: move + look + flashlight + Use all register  [z moved 3.92, yaw 0.336, light True, use x1, vec [0, 1]]
+PASS [phone landscape] lifting the flashlight/Use fingers does not interrupt the stick  [vec=[0, 1]]
+PASS [phone landscape] stick stops after the last finger leaves
+PASS [phone landscape] system touch-cancel (e.g. gesture takeover) releases the stick  [vec=[0, 0] speed=0.00]
+PASS [phone landscape] window blur releases the stick  [vec=[0, 0]]
+PASS [phone landscape] rotating the screen while holding releases the stick  [vec=[0, 0]]
+PASS [phone landscape] 30 rapid taps leave nothing stuck  [vec=[0, 0]]
+PASS [phone landscape] the stick still works after the spam
+PASS [phone landscape] Sprint button (held) speeds up and stops when released  [sprinting=True speed=3.00 stamina=0.76, after release False]
+PASS [phone landscape] Crouch button toggles crouch
+PASS [phone landscape] Light button toggles the flashlight
+PASS [phone landscape] Use button opens the door the player is looking at
+PASS [phone landscape] Bag button opens/closes; movement is paused only while it is open
+PASS [phone landscape] input diagnostics overlay shows live touch stats  [input: pointer  down 57 move 94 up 36 cancel 11 ignored 0 takeover 0  last pointermove | stick id 62 look id null  vec 0.00,1.00  speed 1.70 | tick 3685  fps 15  800x360 dpr 3  Android 12 Chrome/120.0.0.0 | errors: none]
+PASS [phone landscape] a crashing audio module cannot freeze the game or the controls
+PASS [phone landscape] no console/page errors  [audio Error: boom
+    at __game.director.update (eval at evaluate (:311:30), <anonymous>:1:40)
+    at http://localhost:8768/dist/app.js:4105:36
+    at safe (htt]
+
+== phone portrait 360x800 @3x ==
+PASS [phone portrait] start overlay is shown and a tap dismisses it
+PASS [phone portrait] nothing blocks the touch zones (hit-test grid)  [[]]
+PASS [phone portrait] stick forward: player moves that way (smooth, <= walk speed)  [dx=0.00 dz=-0.94 speed=1.70]
+PASS [phone portrait] stick backward: player moves that way (smooth, <= walk speed)  [dx=0.00 dz=0.96 speed=1.70]
+PASS [phone portrait] stick left: player moves that way (smooth, <= walk speed)  [dx=-0.85 dz=0.00 speed=1.70]
+PASS [phone portrait] stick right: player moves that way (smooth, <= walk speed)  [dx=0.85 dz=0.00 speed=1.70]
+PASS [phone portrait] stick forward-right: player moves that way (smooth, <= walk speed)  [dx=0.65 dz=-0.71 speed=1.70]
+PASS [phone portrait] stick forward-left: player moves that way (smooth, <= walk speed)  [dx=-0.64 dz=-0.68 speed=1.70]
+PASS [phone portrait] stick back-right: player moves that way (smooth, <= walk speed)  [dx=0.56 dz=0.62 speed=1.70]
+PASS [phone portrait] stick back-left: player moves that way (smooth, <= walk speed)  [dx=-0.63 dz=0.67 speed=1.70]
+PASS [phone portrait] releasing the finger always stops movement (no stuck stick)  [vec=[0, 0] speed=0.00]
+PASS [phone portrait] four fingers at once: move + look + flashlight + Use all register  [z moved 3.42, yaw 0.336, light True, use x1, vec [0, 1]]
+PASS [phone portrait] lifting the flashlight/Use fingers does not interrupt the stick  [vec=[0, 1]]
+PASS [phone portrait] stick stops after the last finger leaves
+PASS [phone portrait] system touch-cancel (e.g. gesture takeover) releases the stick  [vec=[0, 0] speed=0.00]
+PASS [phone portrait] window blur releases the stick  [vec=[0, 0]]
+PASS [phone portrait] rotating the screen while holding releases the stick  [vec=[0, 0]]
+PASS [phone portrait] 30 rapid taps leave nothing stuck  [vec=[0, 0]]
+PASS [phone portrait] the stick still works after the spam
+PASS [phone portrait] Sprint button (held) speeds up and stops when released  [sprinting=True speed=3.00 stamina=0.81, after release False]
+PASS [phone portrait] Crouch button toggles crouch
+PASS [phone portrait] Light button toggles the flashlight
+PASS [phone portrait] Use button opens the door the player is looking at
+PASS [phone portrait] Bag button opens/closes; movement is paused only while it is open
+PASS [phone portrait] input diagnostics overlay shows live touch stats  [input: pointer  down 57 move 94 up 36 cancel 11 ignored 0 takeover 0  last pointermove | stick id 62 look id null  vec 0.00,1.00  speed 1.70 | tick 2484  fps 23  360x800 dpr 3  Android 12 Chrome/120.0.0.0 | errors: none]
+PASS [phone portrait] a crashing audio module cannot freeze the game or the controls
+PASS [phone portrait] no console/page errors  [audio Error: boom
+    at __game.director.update (eval at evaluate (:311:30), <anonymous>:1:40)
+    at http://localhost:8768/dist/app.js:4105:36
+    at safe (htt]
+
+54/54 passed

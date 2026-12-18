@@ -1,0 +1,12 @@
+PASS normal start: "Загрузка…" turns into "Нажмите, чтобы начать"
+PASS a single tap on the start screen starts the game (overlay hidden, Android 8 / Chrome 74 UA)
+PASS syntax error in the bundle (what an old WebView does with newer syntax): the reason is shown on the start screen  [Ошибка запуска: Uncaught SyntaxError: Unexpected token ';' @app.js:1 [Chrome/74.0.3729.136 / Android 8.0]]
+PASS runtime error while starting: the reason is shown on the start screen  [Ошибка запуска: Uncaught Error: boom at start @app.js:1 [Chrome/74.0.3729.136 / Android 8.0]]
+PASS silent hang: after 5 s the screen explains it and names the WebView version  [Игра не запустилась (нет ответа 5 с). WebView: Chrome/74.0.3729.136 / Android 8.0. Обновите «Android System WebView» и Chrome в Google Play.]
+PASS game script missing from the APK: the screen names the missing file (no silent black screen)  [Не загружен файл: dist/app.js [Chrome/74.0.3729.136 / Android 8.0]]
+PASS no WebGL2 on the device: a clear error is shown instead of a dead screen  [WebGL2 is not available on this device]
+PASS APK folder layout (/assets/index.html, /assets/dist/app.js, /assets/assets/audio/*.wav): game starts, all relative URLs resolve  [errors=[] http>=400=[]]
+PASS APK layout: all 29 sounds load from assets/assets/audio/  [29/29, requests=29]
+PASS APK layout: bundle was fetched from assets/dist/app.js
+
+10/10 passed
